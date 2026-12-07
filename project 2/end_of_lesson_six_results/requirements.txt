@@ -1,0 +1,5 @@
+asgiref==3.13.0
+Django==5.2.20
+sqlparse==0.6.1
+# Lesson 6 also installs python-dotenv (Step 12) so the WSGI file can read your .env file.
+python-dotenv==1.2.4

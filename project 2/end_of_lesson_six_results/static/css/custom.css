@@ -1,0 +1,32 @@
+/* project_2/static/css/custom.css */
+p {
+    font-size: 18pt;
+}
+
+textarea {
+    padding: 10px;
+}
+
+.current_topic {
+    color: rgb(40, 88, 209);
+    font-weight: bold;
+}
+
+.list-group-item:hover {
+    background-color: rgb(250, 250, 250);
+}
+
+.date {
+    font-style: italic;
+}
+
+.carousel-item img {
+    height: 500px;      /* Set desired height */
+    object-fit: cover;  /* Crop to fit, maintaining aspect ratio */
+    width: 100%;        /* Ensure full width */
+}
+
+.carousel {
+    max-width: 800px;   /* Optional: limit width */
+    margin: 0 auto;     /* Center horizontally */
+}
