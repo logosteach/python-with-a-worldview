@@ -1,0 +1,18 @@
+<!-- project_2/journal/templates/journal/topics.html -->
+{% extends 'journal/base.html' %}
+
+{% block content %}
+
+<p>Prayer Topics</p>
+
+<ul>
+    {% for topic in topics %}
+        <li><a href="{% url 'journal:topic' topic.id %}">{{ topic.text }}</a></li>
+    {% empty %}
+        <li>No prayer topics have been added yet.</li>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'journal:new_topic' %}">Add a new prayer topic</a>
+
+{% endblock content %}
