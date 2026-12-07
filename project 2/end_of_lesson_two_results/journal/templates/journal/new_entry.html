@@ -1,0 +1,16 @@
+<!-- project_2/journal/templates/journal/new_entry.html -->
+{% extends 'journal/base.html' %}
+
+{% block content %}
+
+<p>
+    <a href="{% url 'journal:topic' topic.id %}">{{ topic }}</a>
+</p>
+<p>Add a new entry in your prayer journal</p>
+<form action="{% url 'journal:new_entry' topic.id %}" method="post">
+    {% csrf_token %}
+    {{ form.as_div }}
+    <button name="submit">Add prayer entry</button>
+</form>
+
+{% endblock content %}
