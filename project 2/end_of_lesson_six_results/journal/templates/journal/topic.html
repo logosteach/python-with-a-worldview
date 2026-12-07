@@ -1,0 +1,31 @@
+<!-- project_2/journal/templates/journal/topic.html -->
+{% extends 'journal/base.html' %}
+
+{% block content %}
+<h1 class="mb-5"><span class="current_topic">{{ topic.text }}</span></h1>
+
+<h2 class="h2 mb-3 text-muted">Entries</h2>
+
+<p>
+    <a class="btn btn-primary" href="{% url 'journal:new_entry' topic.id %}">Add New Prayer</a>
+</p>
+
+<ul class="list-unstyled mb-3">
+    {% for entry in entries %}
+        <li class="mb-4">
+            <p class="date">{{ entry.date_added|date:'M d, Y H:i' }}</p>
+            {{ entry.text|linebreaks }}
+            <div class="d-flex gap-2">
+                <a class="btn btn-secondary" href="{% url 'journal:edit_entry' entry.id %}">Edit</a>
+                <form action="{% url 'journal:delete_entry' entry.id %}" method="post">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-warning">Delete</button>
+                </form>
+            </div>
+            <hr />
+        </li>
+    {% empty %}
+        <li>No entries for this prayer topic have been added yet.</li>
+    {% endfor %}
+</ul>
+{% endblock content %}
