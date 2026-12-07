@@ -63,7 +63,7 @@ Let's get the fleet moving without worrying about boundaries. The setting of `fl
 
 Next, move over to `main.py` and add in the following changes into the `update()` method.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -82,12 +82,11 @@ Next, move over to `main.py` and add in the following changes into the `update()
 
 Save :floppy_disk: all your work and then run the `main.py` file. The entire fleet should now be moving downwards and off the screen.
 
-_[Picture coming soon: Gators Moving Off Screen]_
-<!-- image pending John's OK: ../static/images/gator_fleet_moving_down.png -->
+![Gators Moving Off Screen](images/gator_fleet_moving_down.png)
 
 _"Hey! Where are you guys going?"_
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 Next, we are going to get them to _bounce_ up and down on the screen like a rubber ball. Find the `_check_edges()` method in `enemy.py`.
 
@@ -107,7 +106,7 @@ Next, we are going to control the fleet motion in the `main.py` file and change 
 
 Let's create two new methods in `main.py` in the `Game` class named, `_check_fleet_boundary_collision_event()` and `_change_fleet_direction()`.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -175,8 +174,7 @@ Next, we proceed to the `_check_events()` method in `main.py` and apply the foll
 
 Save :floppy_disk: all your work and run the game. You should now have an enemy gator fleet that is slowly proceeding towards our hero.
 
-_[Picture coming soon: Fleet Moving Forward]_
-<!-- image pending John's OK: ../static/images/fleet_moving_forward.png -->
+![Fleet Moving Forward](images/fleet_moving_forward.png)
 
 ## Some reset methods
 
@@ -251,7 +249,7 @@ We now acknowledge that our `_check_edges()` method in our `Enemy` class is not 
 
 Now add a new method beneath this one named `_check_left_edge()`
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py
@@ -265,7 +263,7 @@ Now add a new method beneath this one named `_check_left_edge()`
 
 Now return to the `main.py` file and go into the body of your `_check_fleet_boundary_collision_event()` method. Add in the following changes.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -300,7 +298,7 @@ We will use these settings to enforce _demotion_ when an enemy is hit and remova
 
 First, let's go to our `enemy.py` file and create a `demote()` method. This will decrease the enemy level by one each time the enemy gator is hit. Next, we add to the `is_hit()` method by running the `demote()` method.
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py
@@ -321,7 +319,7 @@ First, let's go to our `enemy.py` file and create a `demote()` method. This will
 
 Next, we turn our attention to the `main.py` file and create a new `_check_enemy_hit_by_fire_ball()` method. (Watch the spelling: `fire_ball` with an underscore. We will use this exact name again in Lesson 8.) It has the following implementation.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -360,8 +358,7 @@ Finally we need to go to our `_check_events()` method and call this method we ju
 
 Save :floppy_disk: and run your game. Each time you hit an enemy gator, the gator is demoted. Once you hit a Recky, the gator should disappear from the screen.
 
-_[Picture coming soon: What A Blast!]_
-<!-- image pending John's OK: ../static/images/what_a_blast.png -->
+![What A Blast!](images/what_a_blast.png)
 
 _"Oh yeah! That's what I'm talking about!"_
 
@@ -453,13 +450,11 @@ What are some new attack modes that we could create for our enemy gators? Here, 
 
 Let's say we give our enemy gators the ability to know if there is another enemy gator in front of them or not. 
 
-_[Picture coming soon: New Enemy Attack Strategy]_
-<!-- image pending John's OK: ../static/images/chp_10_new%20enemy%20attack%20strategy%201.png -->
+![New Enemy Attack Strategy](images/chp_10_new_enemy_attack_strategy_1.png)
 
 Once we have this mechanism encoded into our enemy fleet, what will we do with it? Let's give any enemy gator that has no other gator in front of it the ability to charge out of the fleet and attack our hero. We don't want every single gator to have this ability or else the entire front row of Reckys from the beginning of the stage would rush our hero. Let's give them a random chance of charging our hero.
 
-_[Picture coming soon: Attack Strategy 2]_
-<!-- image pending John's OK: ../static/images/chp_10%20new%20enemy%20attack%20strategy%202.png -->
+![Attack Strategy 2](images/chp_10_new_enemy_attack_strategy_2.png)
 
 ## Challenge
 

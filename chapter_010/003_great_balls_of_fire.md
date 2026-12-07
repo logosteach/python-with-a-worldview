@@ -55,7 +55,7 @@ In this lesson, we are going to get the fireball mechanism working. The plan is 
 
 Create an empty Python file named `fireball.py`. Let's begin with the first part of our `__init__()` method. There is a lot of ground to cover here. Again, I've tried to explain as much as possible in the comments in the code block below, so please read through these.
 
-<!-- image pending John's OK: ../static/images/fireball.py.png -->
+![fireball.py](images/fireball_py.png)
 
 ```python
 # project_1/fireball.py
@@ -184,8 +184,7 @@ Notice that in this code we use a `StopWatch()` class. We have not created this 
 
 Ok, so what is going on here? We are loading each frame of animation individually here from the `fireball.png` file. This image file is broken up into two columns and four rows. Remember that many times in this course, counting begins with zero. No change here either. We have column 0, and column 1, and we have rows 0, 1, 2, and 3. The image below shows the location of each frame of animation from the `fireball.png` file.
 
-_[Picture coming soon: Understanding Fireball.png]_
-<!-- image pending John's OK: ../static/images/understanding_fireball.png -->
+![Understanding Fireball](images/understanding_fireball.png)
 
 In case you were wondering from the code block above, an _alpha color_ is a color chosen for the express purpose of not drawing it. That is right! We ignore the alpha color. This helps with transparency effects.
 
@@ -315,7 +314,7 @@ The behaviors of `StopWatch` are simple.
 
 Here is the code.
 
-<!-- image pending John's OK: ../static/images/stopwatch.py.png -->
+![stopwatch.py](images/stopwatch_py.png)
 
 ```python
 # project_1/stopwatch.py
@@ -379,7 +378,7 @@ Now, we turn our attention back to our `main.py` file. That is, our main game co
 
 You will need to add in a new import statement at the top of the file.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -533,7 +532,7 @@ Save :floppy_disk:  all your work and then go into the `gator.py` file.
 
 Add in the following import in `gator.py`.
 
-<!-- image pending John's OK: ../static/images/gator.py.png -->
+![gator.py](images/gator_py.png)
 
 ```python
 # project_1/gator.py
@@ -595,7 +594,7 @@ Ok, now for the timing logic. Save :floppy_disk:  your work and return to the `m
 
 Go to the `_check_key_down_events()` method and alter the code in the section where the user hits the space bar.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py

@@ -58,7 +58,7 @@ When we began this little adventure we originally set `game_active` to `True`. G
 
 Let's create a class for our play button. Conveniently enough, we will name this file `button.py`.
 
-<!-- image pending John's OK: ../static/images/button.py.png -->
+![button.py](images/button_py.png)
 
 ```python
 # project_1/button.py
@@ -116,7 +116,7 @@ Therefore, we implement the button size to be the appropriate dimensions of the 
 
 Next, we return to `main.py` and import our new Button class.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -162,8 +162,7 @@ Next, we draw the button to the screen without any of its functionality programm
 
 Save all your code and run the game, you should see the following, but the game in the background is still running.
 
-_[Picture coming soon: play button drawn]_
-<!-- image pending John's OK: ../static/images/play%20button%20drawn.png -->
+![play button drawn](images/play_button_drawn.png)
 
 Next we will tweak how the `update()` method is called by adding in a new condition based upon `self.game_active`. If we had not set this value to `False` at the beginning of this lesson, then we would not see our button.
 
@@ -263,7 +262,7 @@ One more small thing. We do not want the space bar to shoot fireballs while the 
 
 When the hero loses all his lives, the game should be reset, the high score should be saved, and the play button should reappear on the screen by setting the `game_active` attribute back to `False`. Let's create a new method named `reset_game()` and alter our `_lose_a_life()` method a little.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py

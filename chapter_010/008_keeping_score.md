@@ -66,8 +66,7 @@ Why put the font inside our project instead of installing it on the computer? Tw
 > 2. [Install Font on Macintosh](https://www.howtogeek.com/install-manage-mac-fonts/)
 > 3. [Install Font on Linux](https://www.geeksforgeeks.org/how-to-install-fonts-on-linux/)
 
-_[Picture coming soon: PressStart2P]_
-<!-- image pending John's OK: ../static/images/pressStart2P.png -->
+![PressStart2P](images/pressstart2p.png)
 
 ## From text to bitmap
 
@@ -77,7 +76,7 @@ Pygame has some feature rich methods that will allow us to convert a string into
 
 First, we are going to create an object that can hold the basic statistics that are relevant to our game. The statistical attributes that we are interested in are: `score`, `high_score`, `game_level`, and `remaining_lives`. Therefore, our stats instance will not be very long. 
 
-<!-- image pending John's OK: ../static/images/stats.py.png -->
+![stats.py](images/stats_py.png)
 
 ```python
 # project_1/stats.py
@@ -138,8 +137,7 @@ class Stats:
 
 Notice that in the `__init__()` method we have an attribute named `score_file_name`. Now we need to create a folder at the root project level named `saved_resources` and inside this folder, create an empty text file called `high_score.txt`. Go ahead and do this now before proceeding. (If you forget, the game will still start with a high score of 0 and make the folder for you the first time it saves. But it is good practice to set it up yourself.)
 
-_[Picture coming soon: saved_resources]_
-<!-- image pending John's OK: ../static/images/saved_resources.png -->
+![saved_resources](images/saved_resources.png)
 
 _Don't forget to make the folder and the text file inside. Also, make sure this folder is at the same root level as the images folder._
 
@@ -147,7 +145,7 @@ Now that we have a mechanism for keeping our game statistics, let's create the i
 
 ## Scaffolding the scoreboard
 
-<!-- image pending John's OK: ../static/images/scoreboard.py.png -->
+![scoreboard.py](images/scoreboard_py.png)
 
 ```python
 # project_1/scoreboard.py
@@ -218,14 +216,13 @@ We are going to save the high score the user gets into a text file in a folder n
 
 Add in the `saved_resources` folder now to your project.
 
-_[Picture coming soon: saved resources]_
-<!-- image pending John's OK: ../static/images/saved_resources_tree.png -->
+![saved resources](images/saved_resources_tree.png)
 
 ## Creating and drawing gator icons
 
 We want to visually display to the user how many lives remain for our hero. This is where the `prep_gator_icons()` method comes into play.
 
-<!-- image pending John's OK: ../static/images/scoreboard.py.png -->
+![scoreboard.py](images/scoreboard_py.png)
 
 ```python
 # project_1/scoreboard.py
@@ -258,7 +255,7 @@ We want to visually display to the user how many lives remain for our hero. This
 
 Next, we need to create an instance of `stats` and `scoreboard` in our `main.py` file. Let's open that file and head into the end of our `__init__()` method.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -336,14 +333,13 @@ Finally, go into the `_draw_items()` method in the `main.py` file and add in the
 
 And now we have gator icons in the upper-left hand corner! Each time our hero gets hit by an enemy gator, or a baddie reaches the left boundary, the number of icons should reduce by 1. (For now, when the icons run out the game just keeps going. We will fix that in the next lesson.)
 
-_[Picture coming soon: Gator Icons]_
-<!-- image pending John's OK: ../static/images/chp_10_gator_icons.png -->
+![Gator Icons](images/chp_10_gator_icons.png)
 
 ### Display score, high score, and level number
 
 Next, we will display the score, the high score, and the level number the player is on. This is where our `prep` methods comes in. In each `prep` method, we are going to transform our score integers into strings, and then from strings into bitmaps (images that can be drawn to the screen). Let us return again to our `scoreboard.py` file and edit the following methods.
 
-<!-- image pending John's OK: ../static/images/scoreboard.py.png -->
+![scoreboard.py](images/scoreboard_py.png)
 
 ```python
 # project_1/scoreboard.py
@@ -437,7 +433,7 @@ Now, when do we begin scoring in our game? When an enemy has been hit by a fireb
 
 Notice that we grab the hit points **before** we demote the gator. A fireball that hits Blecky earns Blecky's 30 points, not Plecky's 20. Then, if that hit took him out, we add the bonus points for the color he _started_ the stage as. That is what `_original_level` is for.
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py
@@ -481,7 +477,7 @@ Now, we need to implement the `get_kill_score()` and `get_hit_score()` methods.
 
 Now we can finally go to our `main.py` file and update the `_check_enemy_hit_by_fire_ball()` method.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -502,8 +498,7 @@ Now we can finally go to our `main.py` file and update the `_check_enemy_hit_by_
 
 Save :floppy_disk: all your work and run the game. You should see a display panel that contains your lives at the top, along with the high score in the middle and your current score at the right hand side of the screen. In the bottom right is the level number.
 
-_[Picture coming soon: Scoreboard Working]_
-<!-- image pending John's OK: ../static/images/scoreboard%20updated.png -->
+![Scoreboard Working](images/scoreboard_updated.png)
 
 ## Save high score and up the level
 
@@ -596,8 +591,7 @@ project_1/
 
 ### Surf Board Stan
 
-_[Picture coming soon: Surf Board Stan]_
-<!-- image pending John's OK: ../static/images/surf%20board%20stan.gif -->
+![Surf Board Stan](images/surf_board_stan.gif)
 
 Surf board stan is a character in a video game that you and a team are developing for a software company. The game that you are creating is a cross between a side scrolling action game and a role playing game.
 

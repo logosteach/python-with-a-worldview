@@ -48,15 +48,13 @@ Let us learn to _hide ourselves in God by faith in Christ._ It is the only true 
 
 ## Introducing Recky, Plecky, and Blecky
 
-_[Picture coming soon: Recky, Plecky, and Blecky]_
-<!-- image pending John's OK: ../static/images/recky,%20plecky,%20blecky.png -->
+![Recky, Plecky, and Blecky](images/recky_plecky_blecky.png)
 
 These are the gator king's baddies! Recky (red), Plecky (purple) and Blecky (blue) are out to stop you from reaching the gator king and trying to take the crown. Here are their stats.
 
 ## Recky 
 
-_[Picture coming soon: Recky]_
-<!-- image pending John's OK: ../static/images/recky.png -->
+![Recky](images/recky.png)
 
 Recky only takes one shot to remove from the screen. He is worth 50 pts to remove from the screen. He is also worth 10 points if you hit him with a fireball. This makes him worth a total of 60 points. 
 
@@ -64,15 +62,13 @@ Recky is like the pawn on the chess board, he is the first one in line. Recky is
 
 ## Plecky
 
-_[Picture coming soon: Plecky]_
-<!-- image pending John's OK: ../static/images/plecky.png -->
+![Plecky](images/plecky.png)
 
 Plecky takes two shots to remove from the screen. One shot turns him into a Recky, and that hit is worth 20 points. Then one more shot removes him from the screen. That last shot is worth 10 points for the hit, plus 100 points for taking out a gator that started the stage as a Plecky. This makes him worth a total of 130 points. No one knows for sure, but rumor has it that Plecky's goal in life is to become a back-end web developer. He is just doing the _evil baddy_ thing right now to pay the rent.
 
 ## Blecky
 
-_[Picture coming soon: Blecky]_
-<!-- image pending John's OK: ../static/images/blecky.png -->
+![Blecky](images/blecky.png)
 
 Blecky is not to be messed with. He takes a total of three shots to remove from the screen. One shot turns him into a Plecky (30 points), then another into a Recky (20 points), and then finally one more to remove him altogether (10 points, plus 150 points for taking out a gator that started as a Blecky). That makes him a grand total of 210 points. Blecky's one and only mission in life is to make sure you do not succeed! Watch out for Blecky!
 
@@ -92,8 +88,7 @@ Here is a rough outline of the type of steps we need to take to get our fleet dr
 6. Baddy gators will also randomly open their mouths in a menacing way, so we will have to create some type of random generation to flip the animation from mouth closed to mouth open and back again.
 7. Recky is the only one who disappears in one hit. Plecky turns into a Recky when hit once, and Blecky turns into a Plecky, and then a Recky, so we will need to code for this as well.
 
-_[Picture coming soon: Fleet Formation]_
-<!-- image pending John's OK: ../static/images/gator_fleet.png -->
+![Fleet Formation](images/gator_fleet.png)
 
 ## Enemy spritesheet
 
@@ -111,7 +106,7 @@ We will code most of our `Enemy` class in the next lesson, but let's set up a ni
 
 Create an `enemy.py` file in your `project_1` folder, and add in the following imports.
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py

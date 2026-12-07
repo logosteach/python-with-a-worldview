@@ -53,7 +53,7 @@ In like manner, our enemy gators will have no behavior until we program it there
 
 Let's now begin to add in attributes into our `Enemy` class via the `__init__()` method. Replace the `pass` keyword with the new content below into the `__init__()` method. I have added explanations in the comments in the code block below to help you.
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py
@@ -219,7 +219,7 @@ Save :floppy_disk:  all your work. We can now return to where we left off in the
 
 Phew! That was a handful, but we still have a long way to go. We want to make sure everything is still working with that game that we have, so save your `enemy.py` file and then open the `main.py` file. At the top, add in the following import statement.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -236,7 +236,7 @@ Save all your work and then return to the `enemy.py` file.
 
 Now, the goal here is to draw one, count em, just one enemy to the screen at this time. If we can get one drawn, then from there we can create the fleet. To do this, we need to first implement the `set_position()` and `blitme()` methods in the `enemy.py` file. Scroll down until you see the `set_position()` method. Here is the implementation.
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py
@@ -266,7 +266,7 @@ Save :floppy_disk:  your work and then go back to the `main.py` file. Here is th
 
 Add the following line of code in the `__init__()` method of `main.py`
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -308,8 +308,7 @@ Now, we want to draw the enemy using its `blitme()` method. Save :floppy_disk:  
 
 Now save all your work and run the game. You should get the following output.
 
-_[Picture coming soon: One Enemy For Now]_
-<!-- image pending John's OK: ../static/images/one_enemy_for_now.png -->
+![One Enemy For Now](images/one_enemy_for_now.png)
 
 _"You sneaky gator!"_
 
@@ -328,8 +327,7 @@ We need to see if the _level_ data is working so, go back to the `__init__()` me
 
 Save :floppy_disk:  all your work and run the game file again.
 
-_[Picture coming soon: Level Code Is Working]_
-<!-- image pending John's OK: ../static/images/level_code_is_working.png -->
+![Level Code Is Working](images/level_code_is_working.png)
 
 _"This is getting serious!"_
 
@@ -346,8 +344,7 @@ We need a fancy way to calculate the number of gators that we can fit into one c
 
 Here is an illustration of what we are trying to do with a mathematical formula.
 
-_[Picture coming soon: Number of Gators Per Column]_
-<!-- image pending John's OK: ../static/images/calculating_number_of_gators_in_a_column.png -->
+![Number of Gators Per Column](images/calculating_number_of_gators_in_a_column.png)
 
 Next, we want to separate each column by 50% of the gator's width. This will be easy enough. Before we begin creating the next column, we simply move the x value to the left by 1.5 gator widths (that is 100% for the gator, plus 50% for the gap). Here is the code for `create_enemy_fleet()`.
 
@@ -421,8 +418,7 @@ Now return to the very end of the `__init__()` method in the `main.py` file, and
 
 Save :floppy_disk:  all your work and run the file.
 
-_[Picture coming soon: There Be Gators!]_
-<!-- image pending John's OK: ../static/images/there_be_gators!.png -->
+![There Be Gators!](images/there_be_gators.png)
 
 _"There be gators in them waters!"_
 
@@ -464,8 +460,7 @@ So, what were the components of the CRT, and how did they work?
 
 4. Electron Painting Mechanism: Magnets (called deflection coils) bend the beam so it sweeps across the screen one row at a time, from top to bottom, many times every second. This allowed the process to "paint with electrons." The scanning occurs so quickly that the human eye perceives a seamless image. However, if you record a functioning CRT with a video camera, you can detect scan lines that reveal this process in action.
 
-_[Picture coming soon: CRT]_
-<!-- image pending John's OK: ../static/images/CRT.png -->
+![CRT](images/crt.png)
 
 _A classical cathode ray tube television from the 90's._
 

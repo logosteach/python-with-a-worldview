@@ -52,7 +52,7 @@ We do not want the entire fleet to open and close its mouth in perfect unison. T
 
 To accomplish this we will go into our `Enemy` class's `update()` method and add in the ability to generate a random number. If the number generated fits a specific target then the gator will open its mouth. Otherwise, the gator's mouth is closed.
 
-<!-- image pending John's OK: ../static/images/enemy.py.png -->
+![enemy.py](images/enemy_py.png)
 
 ```python
 # project_1/enemy.py
@@ -84,8 +84,7 @@ Why `randint(1, 10)` and not `randint(0, 10)`? Python's `randint()` _includes_ b
 
 In this update we are using the length of the `key_frames` list to prolong the time interval the gator mouth is open. This is another way to control the animation without using the `StopWatch` instance.
 
-_[Picture coming soon: Roaring Gators]_
-<!-- image pending John's OK: ../static/images/mouthy%20mouthy%20gators.png -->
+![Roaring Gators](images/mouthy_mouthy_gators.png)
 
 _"Hear me roar!"_
 
@@ -109,8 +108,7 @@ Before you move on to Lesson 8, make sure:
 
 ## Beyond Python
 
-_[Picture coming soon: Move the Turtle]_
-<!-- image pending John's OK: ../static/images/ap_move_the_turtle_1.png -->
+![Move the Turtle](images/ap_move_the_turtle_1.png)
 
 In the image above the turtle icon is controlled by a turtle instance named `turtle`. This instance has the following behaviors.
 

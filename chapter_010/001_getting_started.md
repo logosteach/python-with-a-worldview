@@ -86,8 +86,7 @@ Using copy/paste to all your code will most likely not be a very good learning e
 
 By the end of this lesson you should have a pygame window open that has an alligator (our hero), drawn in the upper left hand corner, wading in water. The window size we are going for will be `960 x 720` (our little `320 x 240` game surface, stretched 3 times).
 
-_[Picture coming soon: Gator in upper left]_
-<!-- image pending John's OK: ../static/images/gator_drawn_to_screen_first_time_small.png -->
+![Gator in upper left](images/gator_drawn_to_screen_first_time_small.png)
 
 _You should see your gator in the upper left hand corner of the window._
 
@@ -362,8 +361,7 @@ This means that our game will be doing less work in drawing, but our results wil
 
 When you run the program, you should get a small window that looks like this.
 
-_[Picture coming soon: Initial Gator Invader Window]_
-<!-- image pending John's OK: ../static/images/gator_invader_initial.png -->
+![Initial Gator Invader Window](images/gator_invader_initial.png)
 
 Such a cool little window! Do you see now why pygame is useful? It drastically cuts down on the work you and I would have to do in order to get these same results. But wait! There is a whole lot more to come!
 
@@ -389,7 +387,7 @@ Our Game instance right now has several attributes. It will have more very short
 
 ## The settings class
 
-<!-- image pending John's OK: ../static/images/gears_small.png -->
+![gears small](images/gears_small.png)
 
 Now we are going to make a `settings.py` file where we will create a `Settings` class. This is the class object that will hold many of the game's settings. I have decided to create **ALL** the game settings at once. 
 
@@ -399,7 +397,7 @@ This does make the file longer and we will need to wait before everything is ful
 
 Create a Python file named: `settings.py`. Make sure it is NOT in the images folder. Then add the following, _completed settings code block_ to your `settings.py` file.
 
-<!-- image pending John's OK: ../static/images/settings.py.png -->
+![settings.py](images/settings_py.png)
 
 ```python
 # project_1/settings.py
@@ -550,7 +548,7 @@ The phrase: `--snip--` means that there is other code that is there, but there i
 > [!NOTE]
 > **Note**: Look for the sections of code that have the **`NEW`** comment in them. This is the only code you have to add into your file.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -614,8 +612,7 @@ And now the pièce de résistance! (peace-day-resis-tahns) Run our program and s
 
 **Time To Start Digging!** You are encouraged now to check out the documentation for `transform.scale()` on your own at the following link: [transform.scale()](https://pyga.me/docs/ref/transform.html#pygame.transform.scale)
 
-_[Picture coming soon: Gator Invader Scaled Up]_
-<!-- image pending John's OK: ../static/images/gator_invader_scaled_up.png -->
+![Gator Invader Scaled Up](images/gator_invader_scaled_up.png)
 
 _A field of clean blue water!_
 
@@ -623,7 +620,7 @@ So, how cool is that?! :smiley:
 
 ## Time for our hero
 
-<!-- image pending John's OK: ../static/images/single_gator.py.png -->
+![Single Gator](images/single_gator_py.png)
 
 And now the moment we have been waiting for. It is time to draw our hero to the screen! (I hear thunderous applause as I take a bow.) You will need to have the `gator.png` file that comes with this text.
 
@@ -639,7 +636,7 @@ The _pinkish_ color is magenta. Magenta is considered, by many game developers t
 
 Next, we begin our `gator.py` file where all the logic will go for our hero. Here is the scaffold. Get ready! This is a lot at once, and we will need time to digest it.
 
-<!-- image pending John's OK: ../static/images/gator.py.png -->
+![gator.py](images/gator_py.png)
 
 ```python
 # project_1/gator.py
@@ -767,7 +764,7 @@ Now we are going to create and draw our gator to our window. Let's go through th
 3. Implement the gator's built-in `blitme()` method into the game's `_draw_items()` method so that the gator actually draws to the screen.
 4. When editing the `main.py` file, look for any part of the code block below that has the **`# NEW`** comment at the end of the line. This is the only code you need to add in to your file.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -810,8 +807,7 @@ class Game:
 
 Ok, that should be it. Let's see how we did.
 
-_[Picture coming soon: Gator Drawn To Screen First Time]_
-<!-- image pending John's OK: ../static/images/gator_drawn_to_screen_first_time_small.png -->
+![Gator Drawn To Screen First Time](images/gator_drawn_to_screen_first_time_small.png)
 
 Nice! There he is! Job well done! So, how would we change the gator's location on the screen? Easy! Just change the x and y components of its corresponding `rect` attribute.
 
@@ -867,8 +863,7 @@ You see the origin (0, 0) is located.. Are you ready? At the upper left-hand cor
 
 ### Drawing to a screen
 
-_[Picture coming soon: Drawing To A Screen]_
-<!-- image pending John's OK: ../static/images/chp_010_drawing_to_a_screen.png -->
+![Drawing To A Screen](images/chp_010_drawing_to_a_screen.png)
 
 Study the following diagram of a screen and how it is oriented. Consider the point located at `(x1, y1)`. 
 

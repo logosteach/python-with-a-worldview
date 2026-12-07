@@ -52,8 +52,7 @@ To get our gator to move, we need to be able respond to keyboard commands. `pyga
 
 So which keys are we going to focus on? Well, there are several that will become important, but for this lesson we are going to focus on the `UP`, `DOWN`, `LEFT`, and `RIGHT` arrow keys, the `q` key (to quit), and the `1` key (for a handy tool we will build). The `SPACEBAR` gets its turn in the next lesson.
 
-_[Picture coming soon: keyboard]_
-<!-- image pending John's OK: ../static/images/computer_keyboard.png -->
+![keyboard](images/computer_keyboard.png)
 
 _Your keyboard layout might be different than the one presented here, but your keyboard will have the keys that we will focus on in this lesson._
 
@@ -61,7 +60,7 @@ _Your keyboard layout might be different than the one presented here, but your k
 
 First, let's move into the `settings.py` file and scroll down to the gator settings. We created the full `settings.py` file in the last lesson, so you don't need to add in the following lines. Just check to make sure they are there.
 
-<!-- image pending John's OK: ../static/images/settings.py.png -->
+![settings.py](images/settings_py.png)
 
 ```python
 # project_1/settings.py
@@ -87,7 +86,7 @@ if event.key == pygame.K_UP:
 
 Now, open up your `gator.py` file and update the following attributes in the `__init__()` method.
 
-<!-- image pending John's OK: ../static/images/gator.py.png -->
+![gator.py](images/gator_py.png)
 
 ```python
 # project_1/gator.py
@@ -113,7 +112,7 @@ Now save the `gator.py` file and then move over to `main.py`.
 
 It is time to update your `_check_key_down_events()`, `_check_key_up_events()`, and `_check_events()` methods.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -165,7 +164,7 @@ Now it is finally time to put the motion logic into the gator's `update()` metho
 
 We want _nice_, _smooth_ motion. If we just updated the gator's rect object, like it is, then our motion will be _jittery_. Let's go back to the `__init__()` method in the `gator.py` file and add in two very important lines of code.
 
-<!-- image pending John's OK: ../static/images/gator.py.png -->
+![gator.py](images/gator_py.png)
 
 ```python
 # project_1/gator.py
@@ -219,8 +218,7 @@ Now the only thing we need to do is make sure that `gator.update()` runs. How do
 
 Save all your work, check for typos. If you did everything you were instructed to do, your gator should now move with the appropriate key presses. Give it a try now.
 
-_[Picture coming soon: gator on the move]_
-<!-- image pending John's OK: ../static/images/gator_on_the_move.png -->
+![gator on the move](images/gator_on_the_move.png)
 
 _So, how cool is this?! I really like seeing results like this. I hope you do too._ 
 
@@ -235,7 +233,7 @@ The second problem is that we do not want our gator to go off screen. We want to
 
 If you figured out the stopping problem, it is because there is no code (just `pass`) in our `_check_key_up_events()` method. When you let go of a key, nobody tells the gator to stop! Let's remedy that now.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -267,8 +265,7 @@ You see, in this game, our gator will only be able to move to the half way point
 
 Secondly, we are going to have a scoreboard at the top of the screen, and maybe a little panel with information at the bottom. Here is a quick preview of where we are going.
 
-_[Picture coming soon: A Quick Preview]_
-<!-- image pending John's OK: ../static/images/chp_010_a_preview_of_things_to_come.png -->
+![A Quick Preview](images/chp_010_a_preview_of_things_to_come.png)
 
 _This is where we are going. An army of evil gators on the right, a scoreboard above and little sub panel below that is hidden. It looks like the water. Even cute little gator icons that represent the number of remaining lives._
 
@@ -278,8 +275,7 @@ I really had a lot of fun with this little game. We are still in development rig
 
 A good game developer also develops their own tools to help them make a great game. That is what we are going to do right now. We are going to give our game the ability to draw some guides (lines) that show the boundaries where our little gator will be allowed to travel. Let's start the process now.
 
-_[Picture coming soon: Creating Guides]_
-<!-- image pending John's OK: ../static/images/chp_010_the_guides_in_place.png -->
+![Creating Guides](images/chp_010_the_guides_in_place.png)
 
 Now the decision I have made is to provide for you two files that I made to make this work. Make sure you have the two Python files placed into your root project folder.
 
@@ -356,7 +352,7 @@ class Guide(Sprite):
 
 Once you have these files in your project's root folder, let's add in the following lines of code into our `main.py` file to get this working. Here are the new items you need to import and update.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
@@ -507,8 +503,7 @@ Notice that we use **two** `if` statements, one for left and right, and one for 
 
 Our little hero should now be limited to the left hand portion of the stage. Save all your files and try the game.
 
-_[Picture coming soon: Gator Bounded]_
-<!-- image pending John's OK: ../static/images/gator_bounded.png -->
+![Gator Bounded](images/gator_bounded.png)
 
 ## Center the gator
 
@@ -528,7 +523,7 @@ Open the `gator.py` file and add in the `center_gator()` method. Make sure it ha
 
 Now return to the `__init__()` method in the `main.py` file and add in the following line.
 
-<!-- image pending John's OK: ../static/images/main.py_small.png -->
+![main.py](images/main_py_small.png)
 
 ```python
 # project_1/main.py
