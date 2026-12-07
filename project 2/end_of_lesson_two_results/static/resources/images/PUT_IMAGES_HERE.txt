@@ -1,0 +1,1 @@
+Copy the picture files from chapter_011/project_images into this folder (see the README one level up).
