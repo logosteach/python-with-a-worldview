@@ -1,0 +1,14 @@
+<!-- project_2/journal/templates/journal/edit_entry.html -->
+{% extends "journal/base.html" %}
+
+{% block content %}
+    <p>Current Topic: <a href="{% url 'journal:topic' topic.id %}"><span class="current_topic">{{ topic }}</span></a></p>
+
+    <h2 class="h2 mb-3 text-muted">Edit entry</h2>
+
+    <form action="{% url 'journal:edit_entry' entry.id %}" method="post">
+        {% csrf_token %}
+        {{ form.as_div }}
+        <button class="btn btn-primary mt-3" name="submit">Save changes</button>
+    </form>
+{% endblock content %}
