@@ -13,3 +13,5 @@ Students: use the updated online lessons in [chapter_010](chapter_010/README.md)
 ## Chapter 11: Building a Django Web App
 
 Students: use the updated online lessons in [chapter_011](chapter_011/README.md) instead of Chapter 11 in the printed textbook.
+
+Project 2 (the Django prayer journal): after each lesson you can check your work against the matching end-of-lesson folder in [project 2](project%202/README.md).
