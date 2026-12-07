@@ -1,0 +1,86 @@
+# project_2/journal/views.py
+from django.shortcuts import render, redirect, get_object_or_404
+
+from .models import Topic, Entry
+from .forms import TopicForm, EntryForm
+
+
+def index(request):
+    """The home page for the journal app."""
+    return render(request, 'journal/index.html')
+
+
+def topics(request):
+    """Show all topics."""
+    topics = Topic.objects.order_by('date_added')
+    context = {'topics': topics}
+    return render(request, 'journal/topics.html', context)
+
+
+def topic(request, topic_id):
+    """Show a single topic and all its entries."""
+    topic = get_object_or_404(Topic, id=topic_id)
+
+    # Get the entries associated with this topic, newest first.
+    entries = topic.entry_set.order_by('-date_added')
+
+    # Our context ship contains two passengers this time.
+    context = {'topic': topic, 'entries': entries}
+    return render(request, 'journal/topic.html', context)
+
+
+def new_topic(request):
+    """Allow user to add a new prayer topic."""
+    if request.method != 'POST':
+        # No data submitted; create a blank form for a GET request.
+        form = TopicForm()
+    else:
+        # POST data submitted; process the data.
+        form = TopicForm(data=request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('journal:topics')
+
+    # Display a blank or invalid form.
+    context = {'form': form}
+    return render(request, 'journal/new_topic.html', context)
+
+
+def new_entry(request, topic_id):
+    """Add a new prayer entry for a specific topic."""
+    topic = get_object_or_404(Topic, id=topic_id)
+
+    if request.method != 'POST':
+        # Nothing submitted by user. Create a blank form.
+        form = EntryForm()
+    else:
+        # POST data submitted; process data.
+        form = EntryForm(data=request.POST)
+        if form.is_valid():
+            new_entry = form.save(commit=False)
+            new_entry.topic = topic
+            new_entry.save()
+            return redirect('journal:topic', topic_id=topic_id)
+
+    # Display a blank or invalid form.
+    context = {'topic': topic, 'form': form}
+    return render(request, 'journal/new_entry.html', context)
+
+
+def edit_entry(request, entry_id):
+    """Edit an existing entry."""
+    entry = get_object_or_404(Entry, id=entry_id)
+    topic = entry.topic
+
+    if request.method != 'POST':
+        # Initial request; pre-fill form with current entry.
+        form = EntryForm(instance=entry)
+    else:
+        # POST data submitted; process data.
+        form = EntryForm(instance=entry, data=request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('journal:topic', topic_id=topic.id)
+
+    context = {'entry': entry, 'topic': topic, 'form': form}
+    return render(request, 'journal/edit_entry.html', context)
